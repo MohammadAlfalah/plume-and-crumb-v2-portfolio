@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Plume & Crumb — a dark dawn kitchen warmed by oven light">
+  <defs>
+    <radialGradient id="sky" cx="72%" cy="8%" r="120%">
+      <stop offset="0%" stop-color="#241a13"/>
+      <stop offset="42%" stop-color="#17110E"/>
+      <stop offset="100%" stop-color="#0f0b09"/>
+    </radialGradient>
+    <radialGradient id="oven" cx="50%" cy="118%" r="90%">
+      <stop offset="0%" stop-color="#E9A23B" stop-opacity="0.6"/>
+      <stop offset="34%" stop-color="#8A3B12" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#8A3B12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="30%" stop-color="#FFDE96" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFDE96" stop-opacity="0.16"/>
+      <stop offset="66%" stop-color="#FFDE96" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <rect width="1200" height="630" fill="url(#oven)"/>
+  <rect width="1200" height="630" fill="url(#shaft)"/>
+  <g fill="#F4E8D6" opacity="0.5">
+    <circle cx="300" cy="220" r="2"/><circle cx="420" cy="160" r="1.4"/><circle cx="520" cy="300" r="1.8"/>
+    <circle cx="680" cy="180" r="1.3"/><circle cx="760" cy="360" r="2.2"/><circle cx="880" cy="240" r="1.5"/>
+    <circle cx="360" cy="420" r="1.6"/><circle cx="600" cy="460" r="1.3"/><circle cx="820" cy="120" r="1.2"/>
+  </g>
+  <text x="600" y="330" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#F4E8D6" letter-spacing="1">Plume &amp; Crumb</text>
+  <text x="600" y="384" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#E9A23B" letter-spacing="6" text-transform="uppercase">LAYERED BY HAND · BAKED AT DAWN</text>
+</svg>
